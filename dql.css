@@ -1,0 +1,22 @@
+body { background: #000; color: #eee; font: 15px "Times New Roman", serif; max-width: 860px; margin: 0 auto; padding: 0 8px 16px; }
+a { color: #eee; }
+a:visited { color: #999; }
+.banner { background: #a00; text-align: center; font: 30px Impact, "Arial Rounded MT Bold", Arial, sans-serif; padding: 8px; }
+.banner a { color: #fff; text-decoration: none; }
+.menu { text-align: center; }
+h1 { font: 22px Arial, Helvetica, sans-serif; text-align: center; }
+h2 { background: #a00; color: #ddd; font: bold 17px Arial, Helvetica, sans-serif; padding: 5px 4%; }
+h2 span { float: right; font-weight: normal; }
+h3 { font-size: 15px; margin: 18px 0 6px; }
+.text { margin: 0 40px 24px; }
+.foot { background: #a00; padding: 2px 6px; margin-top: 30px; }
+.foot i { float: right; }
+table { border-collapse: collapse; }
+pre { white-space: pre-wrap; }
+td table, .text table { max-width: 100%; }
+.day { white-space: nowrap; }
+td, th { text-align: left; padding: 2px 16px 2px 0; vertical-align: top; }
+th { color: #999; font-weight: normal; }
+.num { text-align: right; }
+.note { color: #999; }
+img { border: 0; vertical-align: text-bottom; }
